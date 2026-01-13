@@ -2,7 +2,7 @@
 
 ## Quick Reference: What Each File Does
 
-### `streaming.py` (677 lines)
+### `streaming.py` 
 
 **What it does**: Core streaming infrastructure
 
@@ -18,7 +18,7 @@
 - Automatic format detection
 - Dynamic results initialization for live sources
 
-### `streaming_sources.py` (443 lines)
+### `streaming_sources.py` 
 
 **What it does**: Live data source connectors
 
@@ -35,7 +35,7 @@
 - CSV parser with timestamp detection (FIXED)
 - Rate limit handling
 
-### `streaming_plots.py` (343 lines)
+### `streaming_plots.py` 
 
 **What it does**: Visualization utilities
 
@@ -45,7 +45,7 @@
 - `plot_multi_convergence()`: Side-by-side convergence plots
 - `plot_streaming_summary()`: Comprehensive dashboard
 
-### `BayOTIDE.py` (~810 lines, ~550 modified)
+### `BayOTIDE.py` 
 
 **What it does**: BayOTIDE streaming wrapper
 
@@ -59,7 +59,7 @@
 
 
 
-### `model_BayOTIDE.py` (~650 lines, ~50 modified)
+### `model_BayOTIDE.py` 
 
 **What it does**: Core BayOTIDE model
 
@@ -69,7 +69,7 @@
 
 
 
-### `bayotide.py` (~100 lines, ~30 modified)
+### `bayotide.py` 
 
 **What it does**: Entry point for BayOTIDE
 
