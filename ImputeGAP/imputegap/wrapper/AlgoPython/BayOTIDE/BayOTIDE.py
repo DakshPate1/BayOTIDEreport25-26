@@ -234,7 +234,7 @@ def recovBayOTIDE(incomp_m, K_trend=None, K_season=None, n_season=None, K_bias=N
     if kernel_season_lengthscale_list is not None:
         config["kernel"]["kernel_season"]["lengthscale_list"] = kernel_season_lengthscale_list
 
-    device = "cuda" if torch.cuda.is_available() else "cpu"
+    device = "cpu"
     if verbose:
         print(f"Using device: {device}\n")
 
@@ -501,7 +501,7 @@ class BayOTIDEStreaming:
                 config = yaml.safe_load(f)
         else:
             # Default config with all required keys
-            device = "cuda" if torch.cuda.is_available() else "cpu"
+            device = "cpu"
             config = {
                 "K_trend": self.K_trend,
                 "K_season": self.K_season,
@@ -536,7 +536,7 @@ class BayOTIDEStreaming:
             }
         
         # Ensure device is set (config file may not have it)
-        device = "cuda" if torch.cuda.is_available() else "cpu"
+        device = "cpu"
         config["device"] = device
         
         # Ensure required keys exist
